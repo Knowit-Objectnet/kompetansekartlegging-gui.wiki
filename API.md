@@ -3,7 +3,7 @@
 ## Authentication
 All API calls are locked behind an API key. Contact a team member to be granted one.
 
-The API key must be added to the header as "X-Api-Key" (case sensitive): "mykey"
+The API key must be added to the header as (case sensitive) "X-Api-Key": "mykey"
 
 ## Create Form
 Defines all questions and the categories they belong to. 
