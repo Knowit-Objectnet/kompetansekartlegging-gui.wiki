@@ -47,6 +47,11 @@ We use [DynamoDB Tables](https://eu-central-1.console.aws.amazon.com/dynamodb/ho
 ## Tables
 Generally one table is created for each model type per environment. The names are on the form `ModelName-_envID_-envName`, where the `_envID_-envName` is used to identify the tables in different parts of the application, including the lambdas and in the front-end application.
 
+## Triggers
+For each table, a trigger can be set up, meaning a lambda can be called each time a change happens in the table. 
+
+This is done by clicking the wanted table, and clicking "Triggers" > "Create trigger". 
+
 # CloudWatch
 All the logging in the application is done through [CloudWatch](https://eu-central-1.console.aws.amazon.com/cloudwatch/home?region=eu-central-1#)
 
@@ -65,3 +70,54 @@ Of interest on this page is "Users and Groups", where all the current users are 
 
 To customise the login-view for the federated sign in, go to "UI customization"
 
+# Amplify 
+The application is made through the use of [Amplify](https://eu-central-1.console.aws.amazon.com/amplify/home?region=eu-central-1#/)
+
+## Frontend environments
+The frontend environments are what Amplify hosts to the web. Here you can see the progress of the latest build, and check the logs related to building the page, by clicking "Build", and similarly for the other hosting tasks. 
+
+Connecting further environments can be done simply by clicking connect branch. Do note however, that logging in will not work out of the box.
+
+[TODO]
+
+## Backend environments
+The backend environments are all the different environments created through the amplify cli. You can from here navigate to the environment's respective Authentication (Cognito) or API (AppSync)
+
+# AppSync
+The GraphQL API used by the frontend is created in [AppSync](https://eu-central-1.console.aws.amazon.com/appsync/home?region=eu-central-1#/apis)
+
+Most of the functionality AppSync provides has been - and can be further created using Amplify. AWS Appsync does let you test your queries, but this is made complicated by the use of Google login, as one needs to log in to be authenticated for the API calls. There might be a way around this, but that is unknown.
+
+# Identity and Access Management (IAM)
+AWS uses [IAM](https://console.aws.amazon.com/iam/home?region=eu-central-1#/home) to determine what users and services are allowed to access internally. 
+
+## Adding people to project
+- Go to Users
+- Click "Add user"
+- Choose user name, and check AWS Management Console access and Programmatic access.
+- Click Next
+- Select "Copy permissions from existing user" and select a user with correct policies (such as yourself)
+- Click next until the user is created.
+
+Configuring amplify: [TODO]
+
+## Setting roles and policies for services.
+All services in AWS that utilizes another service needs to be authorized to do so. In most cases this is already handled for us. Setting roles and policies is therefore most relevant when creating lambdas. 
+
+### Policies
+A policy describes a set of actions that a service is allowed (or specifically disallowed) to do. There are many pre-made policies which can be utilized, or custom ones can be created by clicking "Create Policy".
+
+When creating, you must first select a service to grant access to, i.e. DynamoDB, then the specific actions allowed and the resources it is allowed to perform those actions on (Wildcards, *, can be used). 
+
+Custom policies created include:
+- LambdaDynamoDBAccess: Grants access to read and write to all DynamoDB tables.
+
+### Roles
+A role is a set of policies that a specified service is allowed to access. A new one can be created using "Create role"
+
+When creating, you first select the service that is to receive the role, typically Lambda. You then select any number of policies that the role consist of.
+
+Custom roles created include:
+- LambdaDynamoDBRole: Allows the lambda to read and write to all DynamoDB tables
+- LambdaInvocation-DynamoDBRole: Allows the lambda to read and write to all DynamoDB tables, and call other lambda functions
+- DynamoDBStreamsPushRole: Allows the lambda to get Streams from DynamoDB, read and write to DynamoDB tables, read from cognito user pools and call other functions.
