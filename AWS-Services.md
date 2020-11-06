@@ -110,7 +110,7 @@ A policy describes a set of actions that a service is allowed (or specifically d
 When creating, you must first select a service to grant access to, i.e. DynamoDB, then the specific actions allowed and the resources it is allowed to perform those actions on (Wildcards, *, can be used). 
 
 Custom policies created include:
-- LambdaDynamoDBAccess: Grants access to read and write to all DynamoDB tables.
+- `LambdaDynamoDBAccess`: Grants access to read and write to all DynamoDB tables.
 
 ### Roles
 A role is a set of policies that a specified service is allowed to access. A new one can be created using "Create role"
@@ -118,6 +118,6 @@ A role is a set of policies that a specified service is allowed to access. A new
 When creating, you first select the service that is to receive the role, typically Lambda. You then select any number of policies that the role consist of.
 
 Custom roles created include:
-- LambdaDynamoDBRole: Allows the lambda to read and write to all DynamoDB tables
-- LambdaInvocation-DynamoDBRole: Allows the lambda to read and write to all DynamoDB tables, and call other lambda functions
-- DynamoDBStreamsPushRole: Allows the lambda to get Streams from DynamoDB, read and write to DynamoDB tables, read from cognito user pools and call other functions.
+- `LambdaDynamoDBRole`: Allows the lambda to read and write to all DynamoDB tables
+- `LambdaInvocation-DynamoDBRole`: Allows the lambda to read and write to all DynamoDB tables, and call other lambda functions
+- `DynamoDBStreamsPushRole`: Allows the lambda to get Streams from DynamoDB, read and write to DynamoDB tables, read from cognito user pools and call other functions.
