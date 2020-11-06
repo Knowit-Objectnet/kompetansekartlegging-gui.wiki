@@ -14,6 +14,8 @@ Here is a collection of guides that has been found useful for working with AWS:
 
 ## Documentation
 
+[Indexing data with keys (amplify)](https://docs.amplify.aws/cli/graphql-transformer/key)
+
 [Using Lambda with DynamoDB](https://docs.aws.amazon.com/lambda/latest/dg/with-ddb.html)
 
 Under is documentation for the use of the AWS SDK, primarily for use in lambdas.
