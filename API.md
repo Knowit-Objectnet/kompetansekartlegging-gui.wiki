@@ -32,7 +32,7 @@ The body must consist exclusively of a JSON object on the following format:
 ### Returns
 On success, returns a string telling how many environments it was successfully created in. (For now only possible to create one)
 
-## Get Last Image
+## Get Last Data
 Returns the last image, aka. the last answers for each user with for the current form.
 
 ### Path
