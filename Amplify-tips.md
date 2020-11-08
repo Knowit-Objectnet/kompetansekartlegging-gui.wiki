@@ -48,3 +48,31 @@ The workflow that has worked is instead:
 - `amplify push`
 - `git checkout master`
 - `git pull origin dev`
+
+# Updating GraphQL Schema
+
+**NOTE:** Updating the GraphQL schema through Amplify is a powerful, yet fragile process. As such, experience says that any changes to an existing model in the schema is prone to corrupt the existing data. As such, if such a process is to be done while data that should be preserved exist, precautions must be taken to save the data and recreate it in the new format.
+
+The GraphQL schema can be found in "amplify\backend\api\kompetansekartleggin\build\schema.graphql". Any updates in this file will be added to the backend, and the queries and mutations will be updated to match the new schema.
+
+To update follow these steps:
+- Make the changes wanted to the schema
+- To test the functionality without pushing to the backend, you can run `amplify mock api`
+- Run `amplify push` to apply changes to the backend.
+- When prompted to update existing GraphQL resources, choose "Yes".
+
+If making breaking changes, i.e. if creating new indices for a model, following these steps is necessary:
+- Either: Manually delete all data from all the tables in DynamoDB OR
+- Recreate the API:
+	- Make a copy of the updated schema file anywhere on disk.
+	- run `amplify remove api`
+	- "Are you sure?": Yes
+	- run `amplify add api`, and choose "GraphQL"
+	- "API name": click enter or write desired name.
+	- "Authorization type:" Amazon Cognito User Pool
+	- "Advanced settings for the GraphQL API?" Yes
+	- "Auth types:" No
+	- "Conflict detection:" No
+	- "Annotated GraphQL schema:" Yes
+	- Paste the full (absolute) path to the saved copy.
+	- run `amplify push`
