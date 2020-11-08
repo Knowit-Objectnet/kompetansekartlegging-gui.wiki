@@ -63,7 +63,7 @@ To update follow these steps:
 
 If making breaking changes, i.e. if creating new indices for a model, following these steps is necessary:
 - Either: Manually delete all data from all the tables in DynamoDB OR
-- Recreate the API:
+- Recreate the API (Follow [this thread](https://github.com/aws-amplify/amplify-cli/issues/2384) to see if a cleaner method is available yet):
 	- Make a copy of the updated schema file anywhere on disk.
 	- Make a copy of all files in amplify\backend\api\kompetansekartleggin\resolvers
 	- Make a copy all files in amplify\backend\api\kompetansekartleggin\stacks
