@@ -3,24 +3,33 @@ There are a number of lambda functions used in the backend.
 
 They can all be found in the [Lambda Console](https://eu-central-1.console.aws.amazon.com/lambda/home?region=eu-central-1#/functions)
 
-## createFormDefinitionLambda
+## Overview over custom lambdas:
+
+### createFormDefinitionLambda
 
 Used for the external API to create FormDefinitions. (See API)
 
-## getLastImageLambda
+### getLastImageLambda
 
 Used for the external API to get the last answers for each user for the current FormDefinition. (See API)
 
-## pushLastAnswersLambda
+### pushLastAnswersLambda
 
 Pushes updated user answers to external source. Event-driven and runs each time a user updates their answers.
 
-## getAnswersForUserFormLambda
+### getAnswersForUserFormLambda
 
-Returns a cleaned list of all answers for a given UserForm. Used by other functions.
+Returns a cleaned list of all answers for a given UserForm. Used by other functions.  
 
 ## Creating a new lambda
-[TODO]
+
+How to create the function will vary depending on the purpose of the lambda. [This guide](https://aws.amazon.com/blogs/security/how-to-create-an-aws-iam-policy-to-grant-aws-lambda-access-to-an-amazon-dynamodb-table/) has served as a good starting point. Below is therefore just general info.
+
+- In the console, click "Create function".
+- If using an existing blueprint, select "Use a blueprint" and check the one wanted. Else leave "Author from scratch" selected.
+- Under Basic information, choose a function name. If the function needs access to resources past logging, you can select the role by clicking "Change default execution role"
+
+Options worth noting once the lambda is created can be found on the lambda's configuration page. Most notably timeout duration, memory (in basic settings) and retry attempts (in Asynchronous invocation).
 
 # API Gateway: External APIs
 [API Gateway](https://eu-central-1.console.aws.amazon.com/apigateway/main/apis?region=eu-central-1) is the service that exposes external APIs (See API).
@@ -31,7 +40,7 @@ The current API is called `k-guiExternalApi. Click it to see the different optio
 
 ### Resources
 
-To create a new resource... [TODO]
+To create a new resource a guide can be followed, such as [this.](https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-create-api-as-simple-proxy-for-lambda.html)
 
 ### API keys
 
@@ -76,9 +85,33 @@ The application is made through the use of [Amplify](https://eu-central-1.consol
 ## Frontend environments
 The frontend environments are what Amplify hosts to the web. Here you can see the progress of the latest build, and check the logs related to building the page, by clicking "Build", and similarly for the other hosting tasks. 
 
-Connecting further environments can be done simply by clicking connect branch. Do note however, that logging in will not work out of the box.
+Connecting further environments can be done simply by clicking connect branch. Do note however, that signing in will not work out of the box.
 
-[TODO]
+In order to allow for logging in via google for a local host, a number of things must be set up:
+
+- Update Environment table ID:
+	- Go to tables in [DynamoDB](https://eu-central-1.console.aws.amazon.com/dynamodb/home?region=eu-central-1#tables)
+	- Find a table from your newly created env. Tables are named: TableType-generatedid-envname, and open this table.
+	- Copy the string with the table's generated ID and envname, ie. "abc12356789-myenv"
+	- Open helperfunctions.ts > getEnvTableID, and paste the value as return value.
+- Authorize redirect URL:
+	- Open [Google Developer Console](https://console.developers.google.com/)
+	- Open Project "Kompetansekartlegging". If this cannot be found, access must be granted by asking drift.
+	- Open Credentials > OAuth 2.0 Client IDs > Cognito
+	- Add URI: copy one of the existing URI, and change the environment name to yours.
+	- Save
+
+If the environment is to be set up as a published frontend hosted by Amplify, a further step must be done:
+- run `amplify auth update`
+- "What do you want to do?": `Add/Edit signin and signout redirect URIs`
+- "Which redirect signin URI do you want to edit?": Note the existing URIs, copy the link of one and change the environment name with yours.
+- With none selected, click enter
+- "Do you want to add redirect URIs?": Y
+- "Enter your new redirect signin URI": Paste the edited link from earlier, and press enter.
+- "Do you wish to add another URI?": N
+- Repeat the same process for redirect signout URIs.
+- Once all is done, remember to run `amplify push`
+
 
 ## Backend environments
 The backend environments are all the different environments created through the amplify cli. You can from here navigate to the environment's respective Authentication (Cognito) or API (AppSync)
