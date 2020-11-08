@@ -31,7 +31,7 @@ The current API is called `k-guiExternalApi. Click it to see the different optio
 
 ### Resources
 
-To create a new resource...
+To create a new resource... [TODO]
 
 ### API keys
 
