@@ -20,6 +20,17 @@ NOTE: Creating a sandbox environment should only be done if necessary as the ste
 	- Save
 - To make enviroment accessible by others: `git secret hide && git push`
 
+If the environment is to be set up as a published frontend hosted by Amplify, a further step must be done:
+- run `amplify auth update`
+- "What do you want to do?": `Add/Edit signin and signout redirect URIs`
+- "Which redirect signin URI do you want to edit?": Note the existing URIs, copy the link of one and change the environment name with yours.
+- With none selected, click enter
+- "Do you want to add redirect URIs?": Y
+- "Enter your new redirect signin URI": Paste the edited link from earlier, and press enter.
+- "Do you wish to add another URI?": N
+- Repeat the same process for redirect signout URIs.
+- Once all is done, remember to run `amplify push`
+
 # Pulling changes to another environment
 
 For the purposes of this example, imagine you are to pull changes from the `dev` environment into `master`.
