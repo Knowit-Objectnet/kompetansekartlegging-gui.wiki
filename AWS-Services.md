@@ -87,34 +87,11 @@ The frontend environments are what Amplify hosts to the web. Here you can see th
 
 Connecting further environments can be done simply by clicking connect branch. Do note however, that signing in will not work out of the box.
 
-In order to allow for logging in via google for a local host, a number of things must be set up:
-
-- Update Environment table ID:
-	- Go to tables in [DynamoDB](https://eu-central-1.console.aws.amazon.com/dynamodb/home?region=eu-central-1#tables)
-	- Find a table from your newly created env. Tables are named: TableType-generatedid-envname, and open this table.
-	- Copy the string with the table's generated ID and envname, ie. "abc12356789-myenv"
-	- Open helperfunctions.ts > getEnvTableID, and paste the value as return value.
-- Authorize redirect URL:
-	- Open [Google Developer Console](https://console.developers.google.com/)
-	- Open Project "Kompetansekartlegging". If this cannot be found, access must be granted by asking drift.
-	- Open Credentials > OAuth 2.0 Client IDs > Cognito
-	- Add URI: copy one of the existing URI, and change the environment name to yours.
-	- Save
-
-If the environment is to be set up as a published frontend hosted by Amplify, a further step must be done:
-- run `amplify auth update`
-- "What do you want to do?": `Add/Edit signin and signout redirect URIs`
-- "Which redirect signin URI do you want to edit?": Note the existing URIs, copy the link of one and change the environment name with yours.
-- With none selected, click enter
-- "Do you want to add redirect URIs?": Y
-- "Enter your new redirect signin URI": Paste the edited link from earlier, and press enter.
-- "Do you wish to add another URI?": N
-- Repeat the same process for redirect signout URIs.
-- Once all is done, remember to run `amplify push`
-
-
 ## Backend environments
 The backend environments are all the different environments created through the amplify cli. You can from here navigate to the environment's respective Authentication (Cognito) or API (AppSync)
+
+##Setting up new environments
+For information about setting up new environments, see [Amplify Tips](https://github.com/knowit/kompetansekartlegging-gui/wiki/Amplify-tips#creating-new-environment)
 
 # AppSync: GraphQL
 The GraphQL API used by the frontend is created in [AppSync](https://eu-central-1.console.aws.amazon.com/appsync/home?region=eu-central-1#/apis)
