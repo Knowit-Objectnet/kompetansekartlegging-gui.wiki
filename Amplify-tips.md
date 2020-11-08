@@ -65,6 +65,8 @@ If making breaking changes, i.e. if creating new indices for a model, following 
 - Either: Manually delete all data from all the tables in DynamoDB OR
 - Recreate the API:
 	- Make a copy of the updated schema file anywhere on disk.
+	- Make a copy of all files in amplify\backend\api\kompetansekartleggin\resolvers
+	- Make a copy all files in amplify\backend\api\kompetansekartleggin\stacks
 	- run `amplify remove api`
 	- "Are you sure?": Yes
 	- run `amplify add api`, and choose "GraphQL"
@@ -75,4 +77,5 @@ If making breaking changes, i.e. if creating new indices for a model, following 
 	- "Conflict detection:" No
 	- "Annotated GraphQL schema:" Yes
 	- Paste the full (absolute) path to the saved copy.
+	- Paste the saved copies of your resolvers and stacks to the original location. Overwrite any conflicting files with the copies versions.
 	- run `amplify push`
