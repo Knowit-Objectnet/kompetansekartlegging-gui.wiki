@@ -77,5 +77,5 @@ If making breaking changes, i.e. if creating new indices for a model, following 
 	- "Conflict detection:" No
 	- "Annotated GraphQL schema:" Yes
 	- Paste the full (absolute) path to the saved copy.
-	- Paste the saved copies of your resolvers and stacks to the original location. Overwrite any conflicting files with the copies versions.
+	- Paste the saved copies of your resolvers and stacks to the original location. Overwrite any conflicting files with the copied versions.
 	- run `amplify push`
