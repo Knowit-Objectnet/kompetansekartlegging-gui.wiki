@@ -55,7 +55,7 @@ On success, returns the last image as a JSON object on the following format:
         "topic": "My Topic",
         "qid": "unique_id",
         "knowledge": 2.5,
-        "motivation": "3"
+        "motivation": 3
       {
     [
   {
