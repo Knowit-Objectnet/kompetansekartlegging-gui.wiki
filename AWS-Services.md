@@ -75,7 +75,7 @@ Log in functionality, and user verification is handled by [Cognito](https://eu-c
 ## Viewing and editing
 Click "Manage User Pools" > "kompetansekartlegg..." (Note one for each environment, so choose correct env)
 
-Of interest on this page is "Users and Groups", where all the current users are listed and Attribute Mapping, which shows which attributes is gathered from Google when logging in - make sure to leave email, name and picture checked if creating a new environment, if this information should be accessible in the application.
+Of interest on this page is "Users and Groups", where all the current users are listed and Attribute Mapping, which shows which attributes is gathered from Google when logging in - make sure to leave email, name and picture checked if creating a new environment (and set them to the dropdown values Email, Name and Picture), if this information should be accessible in the application.
 
 To customise the login-view for the federated sign in, go to "UI customization"
 
