@@ -107,9 +107,9 @@ To bypass this problem:
 
 Now if you go to AppSync Console and select the same environment as in point 1 -> Queries -> Press "Login with User Pools".
 1. Select the ClientId that has "app_clientWeb" in it (most likely the bottom one).
-2. Use the email u set for your user as the Username (Username = email).
+2. Use the email you set for your user as the Username (Username = email).
 3. Type the temporary password.
-4. Create a new password for the account (for ease u can use "useruser" without "" as then its in tis wiki if you forget).
+4. Create a new password for the account (for ease you can use "useruser" without "" as then its here if you forget).
 
 # Identity and Access Management (IAM): User and service access
 AWS uses [IAM](https://console.aws.amazon.com/iam/home?region=eu-central-1#/home) to determine what users and services are allowed to access internally. 
