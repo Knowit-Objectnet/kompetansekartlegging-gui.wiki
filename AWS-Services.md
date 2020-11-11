@@ -96,7 +96,20 @@ For information about setting up new environments, see [Amplify Tips](https://gi
 # AppSync: GraphQL
 The GraphQL API used by the frontend is created in [AppSync](https://eu-central-1.console.aws.amazon.com/appsync/home?region=eu-central-1#/apis)
 
-Most of the functionality AppSync provides has been - and can be further created using Amplify. AWS Appsync does let you test your queries, but this is made complicated by the use of Google login, as one needs to log in to be authenticated for the API calls. There might be a way around this, but that is unknown.
+Most of the functionality AppSync provides has been - and can be further created using Amplify. AWS Appsync does let you test your queries, but this is made complicated by the use of Google login, as one needs to log in to be authenticated for the API calls. 
+
+To bypass this problem: 
+1. Go to Cognito service -> Manage Usergroups -> Select one of the environments -> Users and groups -> Create User.
+2. Now uncheck "Send invitation", "Mark phone" and "Mark email".
+3. Set the username to "debug.user@debug.user" (without ""). This is just a random email and can be anything, but intentionally using the same one everywhere makes it easier to exclude it from lambdas and functions in the future.
+4. Set Temporary password to anything (example "useruser" without ""), you need to remember this to log into the account the first time.
+5. Press Create user
+
+Now if you go to AppSync Console and select the same environment as in point 1 -> Queries -> Press "Login with User Pools".
+1. Select the ClientId that has "app_clientWeb" in it (most likely the bottom one).
+2. Use the email u set for your user as the Username (Username = email).
+3. Type the temporary password.
+4. Create a new password for the account (for ease u can use "useruser" without "" as then its in tis wiki if you forget).
 
 # Identity and Access Management (IAM): User and service access
 AWS uses [IAM](https://console.aws.amazon.com/iam/home?region=eu-central-1#/home) to determine what users and services are allowed to access internally. 
