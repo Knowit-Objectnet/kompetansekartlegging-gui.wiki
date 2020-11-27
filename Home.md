@@ -7,3 +7,11 @@ Good Links:
 [Video explaining how to make lambda resolvers](https://www.youtube.com/watch?v=uI_S1_ucXi4&ab_channel=AWSFull-Stack)
 
 [Database design (draw.io)](https://drive.google.com/file/d/1O88wu3SED3fjI2wecaRzYk89OJ0hZVP5/view?usp=sharing)
+
+
+
+
+***
+Resolver stuff: 
+
+[Resolver $utils refrence](https://docs.aws.amazon.com/appsync/latest/devguide/resolver-util-reference.html)
