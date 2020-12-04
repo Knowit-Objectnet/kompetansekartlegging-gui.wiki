@@ -13,9 +13,9 @@ We use it with aws and AppSync, and GraphQL as query language.
 
 For documentation from Amplify itself, look [here](https://docs.amplify.aws/cli/graphql-transformer/directives).
 
-`@model` is used to define a table. Without it you will just create a object that can be placed as an item.
+`@model` defines a table. Without it you will just create a object that can be placed as an item.
 
-`@key` is used to define primary key. Also lets you define two keys to make a sorting key to sort the database before queries.
+`@key` defines primary key. Also lets you define two keys to make a sorting key to sort the database before queries.
 
 `@auth` defines roles allowed to access a table, and with what permissions.
 
