@@ -7,6 +7,7 @@ NOTE: Creating a sandbox environment should only be done if necessary as the ste
 - AWS profile: Yes
 - Google Web Client ID and secret: Get from team-provider-info.json > dev > categories > auth > kompetansekartlegging > hostedUIProviderCreds
 - `amplify push`
+- `amplify pull` (ensures src/aws.exports.js is updated)
 - Update Environment table ID:
 	- Go to tables in [DynamoDB](https://eu-central-1.console.aws.amazon.com/dynamodb/home?region=eu-central-1#tables)
 	- Find a table from your newly created env. Tables are named: TableType-generatedid-envname, and open this table.
