@@ -8,7 +8,7 @@ That means any other user has to pass the "team-provider.json" to give informati
 If it's not possible to transfer this file for any reason, its possible to generate it:
 
 * Delete you amplify folder (this can be problematic if you have made changes)
-* Do the command: `amplify pull --appId xxxxxx --envName yyyyy` where xxxx = the appId for the application, and yyyy is the environment you want to pull (recommended to pull dev first atleast)
+* Do the command: `amplify pull --appId xxxxxx --envName yyyyy` where xxxx is the appId for the application, and yyyy is the environment you want to pull (recommended to pull dev first atleast)
 
 You now should have everything from dev pulled locally, and yu can create new environments or pull other ones from the cloud. You cannot change to a environment you have not pulled yet.
 
