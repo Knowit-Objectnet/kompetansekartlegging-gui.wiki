@@ -7,7 +7,7 @@ Earlier we used gitsecret to keep amplify secrets in the github, this is not lon
 That means any other user has to pass the "team-provider.json" to give information on all the amplify environments that is active.
 
 
-## AWS
+## AWS / IAM User
 
 To do this, you need a admin user or you can contact Drift.
 
