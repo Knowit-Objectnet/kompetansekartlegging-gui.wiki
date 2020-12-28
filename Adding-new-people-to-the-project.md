@@ -10,7 +10,7 @@ If it's not possible to transfer this file for any reason, its possible to gener
 * Delete you amplify folder (this can be problematic if you have made changes)
 * Do the command: `amplify pull --appId xxxxxx --envName yyyyy` where xxxx is the appId for the application, and yyyy is the environment you want to pull (recommended to pull dev first atleast)
 
-You now should have everything from dev pulled locally, and yu can create new environments or pull other ones from the cloud. You cannot change to a environment you have not pulled yet.
+You now should have everything from dev pulled locally, and you can create new environments or pull other ones from the cloud. You cannot change to a environment you have not pulled yet.
 
 
 ## AWS / IAM User
