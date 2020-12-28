@@ -1,7 +1,7 @@
 
 # **Currently not working as intended**
 
-***
+Changes to the database structure has created problems for the API lambda's. This just need a fix, but currently the need for an API is not prioritized.
 
 # API Calls
 
