@@ -20,7 +20,7 @@ Here is a collection of guides that has been found useful for working with AWS:
 
 [Using Lambda with DynamoDB](https://docs.aws.amazon.com/lambda/latest/dg/with-ddb.html)
 
-Under is documentation for the use of the AWS SDK, primarily for use in lambdas.
+### Under is documentation for the use of the AWS SDK, primarily for use in lambdas:
 
 [DynamoDB.DocumentClient](https://docs.aws.amazon.com/AWSJavaScriptSDK/latest/AWS/DynamoDB/DocumentClient.html)
 
