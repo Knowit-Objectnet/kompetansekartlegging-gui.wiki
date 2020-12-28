@@ -28,8 +28,9 @@ For documentation from Amplify itself, look [here](https://docs.amplify.aws/cli/
 
 # Dynamodb Queries
 
-Mutations - modification of items in a table (create, update, delete)
 Query - getting items from a table (get, list)
+
+Mutations - modification of items in a table (create, update, delete)
 
 
 
