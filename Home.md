@@ -2,7 +2,7 @@ Welcome to the kompetansekartlegging-gui wiki!
 
 Good Links:
 
-[https://ardalis.com/add-images-easily-to-github/](How to add screenshot images that don't have link to github wiki)
+[https://ardalis.com/add-images-easily-to-github](How to add screenshot images that don't have link to github wiki)
 
 [Video to explain DynamoDB](https://www.youtube.com/watch?v=DIQVJqiSUkE&ab_channel=AWSEvents)
 
