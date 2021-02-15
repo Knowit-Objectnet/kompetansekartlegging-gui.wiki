@@ -4,7 +4,7 @@ NOTE: Any specific line nubmers can change based on when it was updated!
 
 
 
-Here are 2 important variables for sending the catalog:
+Here are 2 important variables for sending the catalog: (App.tsx)
 ![App variables](https://user-images.githubusercontent.com/71315940/107940600-c8cc4e00-6f88-11eb-9ba3-9f5c1bb4c34b.png)
 
 `showFormDefSendButton` is used to show/hide the send button (shown at the top of the screen, under the header). Set this to false, unless you actually need to press the button.
@@ -28,7 +28,7 @@ Example where it's useful to swap:
 
 ## Changing the json structure
 
-If you need to change the json structure for any reason, you will also need to change the code that sends the formdef to the database. This is the current code that you need to change:
+If you need to change the json structure for any reason, you will also need to change the code that sends the formdef to the database. This is the current code that you need to change: (App.tsx)
 ![image](https://user-images.githubusercontent.com/71315940/107946345-32e8f100-6f91-11eb-807f-ca4e0d399a8d.png)
 
 
