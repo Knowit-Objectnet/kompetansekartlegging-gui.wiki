@@ -7,7 +7,7 @@ NOTE: Any specific line nubmers can change based on when it was updated!
 Here are 2 important variables for sending the catalog:
 ![App variables](https://user-images.githubusercontent.com/71315940/107940600-c8cc4e00-6f88-11eb-9ba3-9f5c1bb4c34b.png)
 
-`showFormDefSendButton` is used to show/hide the send button (shown at the top of the screen, under the header). Set tgis to false, unless you actually need to press the button.
+`showFormDefSendButton` is used to show/hide the send button (shown at the top of the screen, under the header). Set this to false, unless you actually need to press the button.
 
 `currentFormJSON` is the version of the catalog to send. It's good practice to always create a new json for every version of the catalog.
 
