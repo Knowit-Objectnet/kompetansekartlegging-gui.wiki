@@ -17,7 +17,7 @@ The formdef json is structured in a way to include categories and questions in s
 
 The way the json structure is right now:
 
-![JSON structure](https://user-images.githubusercontent.com/71315940/107944580-9f162580-6f8e-11eb-8fce-87b1b2838280.png)
+![JSON structure](https://user-images.githubusercontent.com/71315940/107956016-d260b080-6f9e-11eb-9b87-a88681284b24.png)
 
 Everything has to be filled inn(can user null where it's accepted). Index has to be a integer (no decimals or you might get undefined behavior), or you can set it to null if you don't want any sorting.
 
