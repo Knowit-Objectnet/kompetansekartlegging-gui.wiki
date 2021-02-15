@@ -19,7 +19,7 @@ The way the json structure is right now:
 
 ![JSON structure](https://user-images.githubusercontent.com/71315940/107956016-d260b080-6f9e-11eb-9b87-a88681284b24.png)
 
-Everything has to be filled inn(can user null where it's accepted). Index has to be a integer (no decimals or you might get undefined behavior), or you can set it to null if you don't want any sorting.
+Everything marked with "!Important" have to be filled in. Question's categoryText has to match with the text part of a Category, else it will create an error and you will not get a complete question set. Index has to be a integer (no decimals or you might get undefined behavior), or you can set it to null if you don't want any sorting.
 
 If the question topic is repeating within the same category, it's a good idea to either mix them up or swap with the question text (only if it makes sence, can be confusing).
 
