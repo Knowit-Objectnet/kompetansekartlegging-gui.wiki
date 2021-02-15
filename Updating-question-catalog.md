@@ -26,9 +26,10 @@ If the question topic is repeating within the same category, it's a good idea to
 Example where it's useful to swap:
 ![Swap example](https://user-images.githubusercontent.com/71315940/107945154-81958b80-6f8f-11eb-8a79-8b4ef5c6a476.png)
 
+## Changing the json structure
 
-
-
+If you need to change the json structure for any reason, you will also need to change the code that sends the formdef to the database. This is the current code that you need to change:
+![image](https://user-images.githubusercontent.com/71315940/107946345-32e8f100-6f91-11eb-807f-ca4e0d399a8d.png)
 
 
 
