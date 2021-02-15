@@ -1,9 +1,7 @@
 Updated as of 15/02-21
 NOTE: Any specific line nubmers can change based on when it was updated!
 
-## Formdef JSON Structure
 
-The formdef json is structured in a way to include categories and questions in separate arrays, but in the same object. This makes reading the file from code easier since its only 1 object to think about.
 
 Here are 2 important variables for sending the catalog:
 ![App variables](https://user-images.githubusercontent.com/71315940/107940600-c8cc4e00-6f88-11eb-9ba3-9f5c1bb4c34b.png)
@@ -11,5 +9,26 @@ Here are 2 important variables for sending the catalog:
 `showFormDefSendButton` is used to show/hide the send button (shown at the top of the screen, under the header. Usually its set to false.
 
 `currentFormJSON` is the version of the catalog to send. It's good practice to always create a new json for every version of the catalog.
+
+## Formdef JSON Structure
+
+The formdef json is structured in a way to include categories and questions in separate arrays, but in the same object. This makes reading the file from code easier since its only 1 object to think about.
+
+The way the json structure is right now is this:
+![JSON structure](https://user-images.githubusercontent.com/71315940/107944580-9f162580-6f8e-11eb-8fce-87b1b2838280.png)
+
+Index has to be a number, or you can set it to null if you don't want any sorting.
+
+If the question topic is repeating within the same category, it's a good idea to either mix them up or swap with the question text (only if it makes sence, can be confusing).
+
+Example where it's useful to swap:
+![Swap example](https://user-images.githubusercontent.com/71315940/107945154-81958b80-6f8f-11eb-8a79-8b4ef5c6a476.png)
+
+
+
+
+
+
+
 
 
