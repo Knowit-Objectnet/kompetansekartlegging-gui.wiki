@@ -15,7 +15,7 @@ Here are 2 important variables for sending the catalog:
 
 The formdef json is structured in a way to include categories and questions in separate arrays, but in the same object. This makes reading the file from code easier since its only 1 object to think about.
 
-The way the json structure is right now is this:
+The way the json structure is right now:
 ![JSON structure](https://user-images.githubusercontent.com/71315940/107944580-9f162580-6f8e-11eb-8fce-87b1b2838280.png)
 
 Index has to be a number, or you can set it to null if you don't want any sorting.
