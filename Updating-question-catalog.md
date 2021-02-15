@@ -19,7 +19,7 @@ The way the json structure is right now:
 
 ![JSON structure](https://user-images.githubusercontent.com/71315940/107944580-9f162580-6f8e-11eb-8fce-87b1b2838280.png)
 
-Everything has to be filled inn, except if null is accepted. Index has to be a integer (no decimals or you might get undefined behavior), or you can set it to null if you don't want any sorting.
+Everything has to be filled inn(can user null where it's accepted). Index has to be a integer (no decimals or you might get undefined behavior), or you can set it to null if you don't want any sorting.
 
 If the question topic is repeating within the same category, it's a good idea to either mix them up or swap with the question text (only if it makes sence, can be confusing).
 
