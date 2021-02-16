@@ -4,11 +4,10 @@ NOTE: Any specific line numbers can change based on when it was updated!
 
 ## Update checklist
 
-- Copy old form json and rename to todays date (or create a new empty file)
-- Make the changes needed to the questions and categories
-> If you created a new file, copy the structure from the template json, and expand as needed inserting the new questions and categories
-- Update the path variable in App.tsx (currently on line 23)
-
+* Copy old form json and rename to todays date (or create a new empty file)
+* Make the changes needed to the questions and categories
+* * If you created a new file, copy the structure from the template json, and expand as needed inserting the new questions and categories
+* Update the path variable in App.tsx (currently on line 23)
 
 
 Here are 2 important variables for sending the catalog: (App.tsx)
