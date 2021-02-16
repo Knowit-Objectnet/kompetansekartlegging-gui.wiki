@@ -19,7 +19,7 @@ Here are 2 important variables for sending the catalog: (App.tsx)
 
 `currentFormJSON` is the version of the catalog to send. It's good practice to always create a new json for every version of the catalog.
 
-## Formdef JSON Structure
+## Formdef json structure
 
 The formdef json is structured in a way to include categories and questions in separate arrays, but in the same object. This makes reading the file from code easier since its only 1 object to think about.
 
