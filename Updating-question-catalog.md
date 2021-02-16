@@ -10,6 +10,9 @@ NOTE: Any specific line numbers can change based on when it was updated!
 * Update the path variable in App.tsx (currently on line 23)
 
 
+***
+
+
 Here are 2 important variables for sending the catalog: (App.tsx)
 ![App variables](https://user-images.githubusercontent.com/71315940/107940600-c8cc4e00-6f88-11eb-9ba3-9f5c1bb4c34b.png)
 
