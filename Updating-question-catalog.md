@@ -1,6 +1,9 @@
 Updated as of 15/02-21
 
-NOTE: Any specific line nubmers can change based on when it was updated!
+NOTE: Any specific line numbers can change based on when it was updated!
+
+
+
 
 
 
@@ -20,6 +23,8 @@ The way the json structure is right now:
 ![JSON structure](https://user-images.githubusercontent.com/71315940/107956016-d260b080-6f9e-11eb-9b87-a88681284b24.png)
 
 Everything marked with "!Important" have to be filled in. Question's categoryText has to match with the text part of a Category, else it will create an error and you will not get a complete question set. Index has to be a integer (no decimals or you might get undefined behavior), or you can set it to null if you don't want any sorting.
+
+`qid` is used to match 2 questions even after updates. Normally its not set to anything (empty string), but can be set if a question is updated (typo or something). The frontend will then read the questions with the same "qid" as the same question, passing any old values to the new question.
 
 If the question topic is repeating within the same category, it's a good idea to either mix them up or swap with the question text (only if it makes sence, can be confusing).
 
